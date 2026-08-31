@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(135deg, #0f0f0f, #1c1c1c, #2b2114);
+    color: white;
+
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+/* Título */
+label {
+    font-family: "Updock", cursive;
+    font-size: 48px;
+    color: #f7931a;
+    margin-bottom: 25px;
+
+    text-shadow: 0 0 15px rgba(247, 147, 26, 0.4);
+}
+
+/* Imagem do Bitcoin */
+.imagemBitcoin {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    margin-bottom: 30px;
+
+    box-shadow:
+        0 0 20px rgba(247, 147, 26, 0.5),
+        0 0 50px rgba(247, 147, 26, 0.2);
+
+    transition: transform 0.3s ease;
+}
+
+.imagemBitcoin:hover {
+    transform: scale(1.08) rotate(5deg);
+}
+
+/* Valor do Bitcoin */
+#valorBitcoin {
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(247, 147, 26, 0.5);
+    border-radius: 15px;
+
+    padding: 20px 35px;
+
+    min-width: 300px;
+
+    font-size: 28px;
+    font-weight: bold;
+    color: #f7931a;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+
+    backdrop-filter: blur(8px);
+
+    transition: 0.3s ease;
+}
+
+#valorBitcoin:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 35px rgba(247, 147, 26, 0.25);
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+
+    label {
+        font-size: 38px;
+    }
+
+    .imagemBitcoin {
+        width: 140px;
+        height: 140px;
+    }
+
+    #valorBitcoin {
+        min-width: 250px;
+        font-size: 22px;
+        padding: 18px 20px;
+    }
+}
